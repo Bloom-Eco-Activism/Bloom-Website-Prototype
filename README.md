@@ -1,5 +1,5 @@
 # Bloom
-Here is this the Figma link to Bloom, an eco-activism website prototype, which was awarded *Runner Up: Best Design for Gators* at Gator User Design 2025 Design-a-thon. I am currently working on realizing this prototype into an actual full-stack website!
+Here is this the Figma link to Bloom, an eco-activism website prototype, which was awarded *Runner Up: Best Design for Gators* at Gator User Design 2025 Design-a-thon. We are currently working on realizing this prototype into an actual full-stack website!
 
 Figma Link: https://www.figma.com/proto/g1PH7k1EN5cNOubSL2x8aD/DESIGN-ATHON-2025?node-id=389-312&t=lnGxAvtyVc3tKAsk-1&starting-point-node-id=1%3A6
 Devpost Link: https://devpost.com/software/bloom-b7tlu5
@@ -11,3 +11,5 @@ We used FigJam to visualize our ideas. We started with moodboards to explore the
 This is Bloom, our eco-friendly website to meet people in your area who share your green passion. This month’s highlighted community is New York City as you can see, and we have sliding info cards that showcase local initiatives, all designed to grab attention and inspire action right away. Next is our About page, where we highlight our mission statement- to connect people and help communities grow greener together. There’s also a cute plant to water as a reminder of how small actions can lead to real change.
 
 Bloom is designed to make environmental action easier and more personal, so we hope you connect, take action, and Bloom
+
+Authors: Lara Afont, Sofia Godoy, Jenna Sin
